@@ -14,6 +14,6 @@ int main(){
 			suma = suma + matriz[i][j];
 		}
 	}
-
+	cout << suma;
 	return 0;
 }
