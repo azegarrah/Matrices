@@ -12,5 +12,11 @@ int main(){
 			cin >> A[i][j];
 		}
 	}
+	for(int j = 0; j < m; j++){
+        for(int i = 0; i < n; i++){
+            cout << matriz[i][j];
+           
+    	}
+	}
 	return 0;
 }
