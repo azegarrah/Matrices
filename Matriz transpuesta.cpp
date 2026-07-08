@@ -15,7 +15,9 @@ int main(){
 	for(int j = 0; j < m; j++){
         for(int i = 0; i < n; i++){
             cout << matriz[i][j];
-           
+            if(i < n - 1){
+                cout << " ";
+            }
     	}
 	}
 	return 0;
